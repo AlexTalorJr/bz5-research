@@ -32,7 +32,9 @@ Data in transit is protected with HTTPS.
 
 ## Data deletion
 
-Uninstalling the app removes all local data. Deleting your account also deletes your cloud data, including charging records, everything you entered in them, and daily battery summaries. To delete cloud data and your account, contact us at the address below.
+Uninstalling the app removes all local data. Deleting your account also deletes your cloud data, including charging records, everything you entered in them, and daily battery summaries.
+
+To delete your account and cloud data, use the account deletion page: https://carbridge.neardo.work/delete-account. Sign in there with a one-time code sent to your email and confirm. The data is permanently deleted after a 30-day grace period, during which you can cancel the request. You can also contact us at the address below.
 
 ## Contact
 
