@@ -26,7 +26,7 @@ Data in transit is protected with HTTPS.
 
 ## Battery passport links (optional)
 
-If you create a battery passport link, anyone who has the link can open a page with a summary for your car: make and model, odometer reading, battery health, cell voltages, insulation resistance, battery temperature, and monthly distance, energy use and charging totals. The page does not show your VIN, email address, location, place names, prices or device identifiers.
+If you create a battery passport link, anyone who has the link can open a page with a summary for your car: make and model, odometer reading, battery health, battery production date and type, cell voltages, insulation resistance, battery temperature, and monthly distance, energy use and charging totals. The page does not show your VIN, battery serial number, email address, location, place names, prices or device identifiers.
 
 The link works for 30 days, and you can extend it or switch it off in the app at any time. Switching it off, or requesting deletion of your account, stops the link at once and deletes the summary stored for it. The summary of an expired link is deleted within a day. No link exists unless you create one.
 
