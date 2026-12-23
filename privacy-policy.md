@@ -26,7 +26,7 @@ Data in transit is protected with HTTPS.
 ## Permissions
 
 - **Bluetooth** — to connect to your OBD2 adapter.
-- **Location** — only to calculate sunrise and sunset for the automatic light/dark theme. Your location is stored on your device and never leaves it.
+- **Location** — to calculate sunrise and sunset for the automatic light/dark theme and, on Android 11 and older, because the system requires it to scan for Bluetooth adapters. Your location is stored on your device and never leaves it.
 - **Internet / network state** — cloud sync only.
 
 ## Data deletion
