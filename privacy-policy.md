@@ -1,6 +1,6 @@
 # Privacy Policy — BZ5 Companion
 
-**Effective date: 11 July 2026**
+**Effective date: 23 December 2026**
 
 BZ5 Companion ("the app") is an open-source companion app for Toyota/BYD EVs. This policy describes what data the app handles.
 
@@ -11,25 +11,27 @@ BZ5 Companion ("the app") is an open-source companion app for Toyota/BYD EVs. Th
 **Cloud sync (optional, off by default).** If you enable cloud backup, the app sends to our server (carbridge.neardo.work):
 - your email address — used only for sign-in via one-time code;
 - a device identifier (random UUID and a hardware fingerprint derived from Android's device ID) — used to link backups to your devices;
-- your vehicle telemetry and trip history — to back it up and restore it on your devices.
+- your vehicle telemetry and trip history — to back it up and restore it on your devices;
+- your charging records — time, battery percentage and energy of each charge, plus what you enter yourself: price, charging-station meter reading and the name of the place.
 
 Data in transit is protected with HTTPS.
 
 ## What we do NOT do
 
 - No ads, no analytics, no tracking SDKs.
-- No location collection.
+- No location collection: the app never sends your coordinates to our server or anyone else. A place name you type into a charging record is stored as text, exactly as you entered it.
 - No sale or sharing of data with third parties.
 - No data leaves your device unless you enable cloud sync.
 
 ## Permissions
 
 - **Bluetooth** — to connect to your OBD2 adapter.
+- **Location** — only to calculate sunrise and sunset for the automatic light/dark theme. Your location is stored on your device and never leaves it.
 - **Internet / network state** — cloud sync only.
 
 ## Data deletion
 
-Uninstalling the app removes all local data. To delete cloud data and your account, contact us at the address below.
+Uninstalling the app removes all local data. Deleting your account also deletes your cloud data, including charging records and everything you entered in them. To delete cloud data and your account, contact us at the address below.
 
 ## Contact
 
