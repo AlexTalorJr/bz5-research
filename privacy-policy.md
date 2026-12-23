@@ -1,8 +1,8 @@
-# Privacy Policy — BZ5 Companion
+# Privacy Policy — BZ Companion
 
 **Effective date: 23 December 2026**
 
-BZ5 Companion ("the app") is an open-source companion app for Toyota/BYD EVs. This policy describes what data the app handles.
+BZ Companion ("the app") is an open-source companion app for Toyota/BYD EVs. This policy describes what data the app handles.
 
 ## Data the app collects
 
