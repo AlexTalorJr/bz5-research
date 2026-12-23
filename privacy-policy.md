@@ -13,7 +13,7 @@ BZ5 Companion ("the app") is an open-source companion app for Toyota/BYD EVs. Th
 - a device identifier (random UUID and a hardware fingerprint derived from Android's device ID) — used to link backups to your devices;
 - your vehicle telemetry and trip history — to back it up and restore it on your devices;
 - your charging records — time, battery percentage and energy of each charge, plus what you enter yourself: price, charging-station meter reading and the name of the place;
-- daily battery summaries — one record per day with cell voltage spread, battery temperature, insulation resistance and odometer reading. Each record is kept for 10 years, or until you delete your account.
+- daily battery summaries — one record per day with cell voltage spread, lowest and highest cell voltages, the numbers of the lowest and highest cells, battery temperature, insulation resistance and odometer reading. Each record is kept for 10 years, or until you delete your account.
 
 Data in transit is protected with HTTPS.
 
