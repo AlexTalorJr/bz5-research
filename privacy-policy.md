@@ -1,6 +1,6 @@
 # Privacy Policy — BZ Companion
 
-**Effective date: 24 December 2026**
+**Effective date: 28 December 2026**
 
 BZ Companion ("the app") is an open-source companion app for Toyota/BYD EVs. This policy describes what data the app handles.
 
@@ -13,6 +13,7 @@ BZ Companion ("the app") is an open-source companion app for Toyota/BYD EVs. Thi
 - a device identifier (random UUID and a hardware fingerprint derived from Android's device ID) — used to link backups to your devices;
 - your vehicle telemetry and trip history — to back it up and restore it on your devices;
 - your charging records — time, battery percentage and energy of each charge, plus what you enter yourself: price, charging-station meter reading and the name of the place;
+- your electricity prices from the app settings — home price and the dates it applies from, other tariffs with the names you give them, and the currency;
 - daily battery summaries — one record per day with cell voltage spread, lowest and highest cell voltages, the numbers of the lowest and highest cells, battery temperature, insulation resistance and odometer reading. Each record is kept for 10 years, or until you delete your account.
 
 Data in transit is protected with HTTPS.
@@ -38,7 +39,7 @@ The link works for 30 days, and you can extend it or switch it off in the app at
 
 ## Data deletion
 
-Uninstalling the app removes all local data. Deleting your account also deletes your cloud data, including charging records, everything you entered in them, daily battery summaries, and battery passport links.
+Uninstalling the app removes all local data. Deleting your account also deletes your cloud data, including charging records, everything you entered in them, your electricity prices, daily battery summaries, and battery passport links.
 
 To delete your account and cloud data, use the account deletion page: https://carbridge.neardo.work/delete-account. Sign in there with a one-time code sent to your email and confirm. The data is permanently deleted after a 30-day grace period, during which you can cancel the request. You can also contact us at the address below.
 
